@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261127T214059469Z_manual",
-  "createdAt": "2026-11-27T21:40:59.469Z",
+  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261128T184958796Z_manual",
+  "createdAt": "2026-11-28T18:49:58.796Z",
   "trip": {
     "checkIn": "2027-09-15",
     "checkOut": "2027-09-22",
@@ -25,8 +25,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Eight indexed searches: Port Angeles discovery/downtown, Sequim, Joyce and four listing follow-ups. Two new Sequim entire rentals admitted; Georgiana entire-home status clarified; selected baseline facts rechecked. Empty initial search and snippet-free West Side result explicit. Index crawl ages retained; no direct provider access, rental quotes or live availability.",
-      "checkedAt": "2026-11-27T21:40:59.469Z"
+      "details": "Eight indexed searches: downtown/wider Port Angeles, Sequim, Joyce plus four unit follow-ups. Two supported Port Angeles entire homes added; existing Sequim home laundry location enriched and Joyce farmhouse kitchen rechecked without resolving area. Fir Cottage, Hiker's Den and Storybook lack sufficiently explicit whole-unit evidence in retrieved individual results. Index crawl ages retained; no direct access, quotes or availability.",
+      "checkedAt": "2026-11-28T18:48:00Z"
     },
     {
       "provider": "vrbo",
@@ -37,8 +37,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Five indexed searches: regional discovery, Joyce, Sequim townhouse and downtown discovery/exact follow-up. Townhouse kitchen, laundry and upstairs-bed details enriched. No new Vrbo units admitted: carousel-only amenities and Central basecamp entire-unit ambiguity withheld; exact follow-up empty. Joyce namesake outside the target area not admitted. Direct access permission unestablished; no dated quotes.",
-      "checkedAt": "2026-11-27T21:40:59.469Z"
+      "details": "Five indexed searches: Port Angeles, Sequim, Joyce plus Craftsman and Cedar Heights follow-ups. Existing Townhouse/Cozy facts rechecked; matching 7th & Sea cross-list attached, not duplicated. Historic Craftsman whole-unit scope and Cedar Heights individual identity unresolved. Joyce category results not unit evidence. No direct access or date-specific quotes; permission unestablished.",
+      "checkedAt": "2026-11-28T18:48:00Z"
     },
     {
       "provider": "booking",
@@ -49,8 +49,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Four indexed searches: regional hotels/rentals, individual holiday homes, Joyce and Red Lion follow-up. Two supported Port Angeles holiday homes added. Red Lion property-wide microwave/fridge evidence does not establish the Annex room kitchen. Joyce-specific query returned city hotels, not a Joyce unit. Olympic Lodge exact room unresolved. No direct provider access, prices or availability.",
-      "checkedAt": "2026-11-27T21:40:59.469Z"
+      "details": "Four indexed searches: hotels, regional rentals, Sequim unit follow-up and Uptown Inn. Two Sequim holiday homes added; Driftwood index from July2025 explicitly old. Red Lion property/room names retained, property-wide kitchen not promoted to Annex. Uptown exact room unresolved, not added. No direct provider access, dates, prices or availability. Initial regional rental query included Joyce but no qualifying Joyce evidence.",
+      "checkedAt": "2026-11-28T18:48:00Z"
     },
     {
       "provider": "brigadoon",
@@ -61,8 +61,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Shared regional manager discovery and named Lincoln Lounge/Joyce follow-up returned catalogues/attractions only. No individually supported units admitted. Earlier direct 403 not retried or bypassed; no quotes.",
-      "checkedAt": "2026-11-27T21:40:59.469Z",
+      "details": "Shared regional manager discovery and Lincoln Lounge follow-up returned catalogue/manager descriptions only. No supported additions or dated quotes. Earlier direct403 not retried or bypassed. Regional catalogue evidence does not verify individual area/unit coverage.",
+      "checkedAt": "2026-11-28T18:48:00Z",
       "url": "https://sequimrentals.com/our-listings"
     },
     {
@@ -74,8 +74,8 @@
         "joyce"
       ],
       "status": "partially_verified",
-      "details": "Shared regional manager discovery, indexed unit query and two official individual page reads. 7th & Sea and Olympic View facts rechecked; full-kitchen description versus Kitchenette category conflict retained for 7th & Sea. Unit laundry listed, private location unconfirmed. Only Port Angeles individual evidence obtained; other areas unfinished. Rental-price phase BLOCKED / NOT RUN: no authorized date-specific quote route established.",
-      "checkedAt": "2026-11-27T21:40:59.469Z",
+      "details": "Shared regional discovery, indexed West Nine query, official homepage and five individual reads. Three Port Angeles units added; existing 7th & Sea and matching Cherry Hill facts rechecked with kitchen/layout conflicts retained. West Nine homepage long-term category has no explicit individual minimum; seven-night eligibility unknown. Only Port Angeles individual evidence obtained. Rental fresh-price/repeat BLOCKED / NOT RUN: no authorized date-specific quote route.",
+      "checkedAt": "2026-11-28T18:48:00Z",
       "url": "https://olycoastnw.com/"
     },
     {
@@ -83,9 +83,9 @@
       "areas": [
         "downtown_port_angeles"
       ],
-      "status": "verified",
-      "details": "Official hotel homepage booking link redirected to LetsBook. Three existing exact room-only choices observed twice before/after source reload for Sep15-22,2027,seven nights,two adults,zero children,USD. Dates/year and guests checked in dialogs. Totals unchanged, including displayed taxes/fees. Initial hydration errors resolved as the page loaded; no workaround or room selection. Verified covers only these three room choices, not exhaustive inventory.",
-      "checkedAt": "2026-11-27T21:40:52.950Z",
+      "status": "partially_verified",
+      "details": "Official homepage -> hotel-linked booking redirect -> exact-trip LetsBook. Existing three room-only units observed once with unchanged complete USD totals, Sep15-22 2027/seven nights/two adults/zero children. Dates/year/adults checked in dialogs. Repeat source reload failed with page-load/hydration errors; repeat acceptance FAIL, no retry or room selection. Initial fresh observations retained, not a successful repeated check.",
+      "checkedAt": "2026-11-28T18:48:44Z",
       "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0"
     },
     {
@@ -487,11 +487,11 @@
         "kitchen": "full",
         "washer": {
           "state": "yes",
-          "location": "unknown"
+          "location": "in_unit"
         },
         "dryer": {
           "state": "yes",
-          "location": "unknown"
+          "location": "in_unit"
         },
         "parking": "unknown",
         "bedrooms": 2,
@@ -537,6 +537,19 @@
           "scope": "unit",
           "checkedAt": "2026-11-22T05:35:24Z",
           "note": "Indexed entire-place listing in Sequim says two queen bedrooms, full kitchen with gas stove/dishwasher, and full-sized washer and dryer. Machine placement is not specified. Index crawl: 2026-11-16."
+        },
+        {
+          "fields": [
+            "kitchen",
+            "washer",
+            "dryer",
+            "bedrooms"
+          ],
+          "url": "https://www.airbnb.com/rooms/944441161234965972",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Indexed own-home narrative places a full kitchen with gas stove/dishwasher, two queen bedrooms and full-sized washer/dryer inside the home. Laundry location now supported in-unit. Crawl 2026-11-16; not current availability or a quote."
         }
       ],
       "tradeoffs": [
@@ -784,6 +797,17 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:59.469Z",
           "note": "Indexed farmhouse description confirms well-equipped kitchen and three-bedroom farmhouse on five acres. Crawl 2026-11-27T09:20Z. Title/nearby attractions do not establish Joyce geography; area remains unknown."
+        },
+        {
+          "fields": [
+            "listing",
+            "kitchen"
+          ],
+          "url": "https://www.airbnb.com/rooms/18778078",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Own-listing indexed summary again describes a well-equipped kitchen and farmhouse on five acres. Crawl 2026-11-27. Precise Joyce-area assignment remains unsupported; North Dakota namesake excluded. No laundry or availability verification."
         }
       ],
       "tradeoffs": [
@@ -851,6 +875,20 @@
           "scope": "unit",
           "checkedAt": "2026-11-22T05:35:24Z",
           "note": "Primary listing describes a two-bedroom, one-bath house in Port Angeles with a kitchen and washing machine. Kitchen completeness and dryer not established. Numerous carousel amenities belonged to other properties and were ignored. Index crawl: 2026-11-19."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "washer",
+            "bedrooms"
+          ],
+          "url": "https://www.vrbo.com/4969013",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Own two-bedroom/one-bath Port Angeles rental paragraph supports kitchen and washing machine, but not kitchen completeness or dryer. Related-property carousel amenities ignored. Crawl 2026-11-19; known facts retained, no quote."
         }
       ],
       "tradeoffs": [
@@ -934,6 +972,23 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:59.469Z",
           "note": "Own townhome description: Sequim, two bedrooms/2.5 baths; fully stocked kitchen; Washer/Dryer in the laundry room; King and Queen beds upstairs. Crawl 2026-10-22T01:24Z. Related rentals and October one-night rate ignored."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "stairs",
+            "bedrooms"
+          ],
+          "url": "https://www.vrbo.com/5198812",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Own description again supports Sequim two-bedroom townhome, fully stocked cooking kitchen, king/queen beds upstairs and washer/dryer in its laundry room. Crawl 2026-10-22. Other-property carousel facts ignored; no price/availability check."
         }
       ],
       "tradeoffs": [
@@ -1131,6 +1186,40 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:59.469Z",
           "note": "Official individual Port Angeles vacation-home page re-read: four bedrooms, full kitchen in description but Kitchenette in amenities, washer/dryer. Conflict retained; laundry location private/shared unconfirmed. No date-specific quote."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "bedrooms",
+            "walking"
+          ],
+          "url": "https://olycoastnw.com/en/7th-sea-olympic-mid-century-scenic-getaway",
+          "method": "listing_page",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Official page rechecked: Port Angeles 4BR/2BA vacation home, full-kitchen narrative, washer/dryer and walk-to-town claim. Kitchenette category conflict persists; private laundry placement and exact route remain unknown. No dated quote."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "bedrooms",
+            "walking"
+          ],
+          "url": "https://www.vrbo.com/en-gb/p5219890vb",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Indexed cross-listing matches distinctive 7th & Sea name, 4BR/2BA, 2500 sq ft, sleeps eight, same description and bed layout; attached to existing unit rather than added again. Own narrative says full kitchen/washer-dryer/walk to town. Crawl 2026-06-25; no provider quote."
         }
       ],
       "tradeoffs": [
@@ -1734,7 +1823,7 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 Queen Size Bed NON Harbor View / Room only",
-        "checkedAt": "2026-11-27T21:40:52.950Z",
+        "checkedAt": "2026-11-28T18:47:58.044Z",
         "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
@@ -1866,6 +1955,18 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:52.950Z",
           "note": "Exact existing Room only unit: Sep15-22,2027;7 nights;2 adults/0 children;USD 1807.67 including displayed taxes/fees. Same total before/after source reload at 2026-11-27T21:39:43.936Z/2026-11-27T21:40:52.950Z; available-room card. No selection/reservation."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:47:58.044Z",
+          "note": "Official hotel-linked LetsBook first load: exact existing room-only unit, Sep15-22 2027/seven nights/two adults/zero children/USD. Subtotal 1630+displayed taxes/fees 177.67=total 1807.67, marked incl. taxes/fees; Select Room available. Dates/year and adults checked in dialogs. Repeat source reload failed with page-load/hydration errors; no retry or room selection."
         }
       ],
       "tradeoffs": [
@@ -2599,12 +2700,29 @@
           "scope": "unit",
           "checkedAt": "2026-11-22T19:03:49.299Z",
           "note": "Indexed entire Port Angeles bungalow for 2: 1 bedroom, queen Murphy bed, full bathroom, fully stocked kitchen, washer/dryer, private patio/hot tub and free driveway parking. Index crawl 2026-11-01; not a direct page or September availability check."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "bedrooms"
+          ],
+          "url": "https://olycoastnw.com/en/cherry-hill-bungalow-hot-tub-bbq-gardens",
+          "method": "listing_page",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Official same-name 400 sq ft bungalow for two with queen Murphy bed matches original unit details. Source calls layout studio-style despite one-bedroom header; fully stocked kitchen narrative conflicts with Kitchenette category. Washer/dryer listed, private placement not established. Alley location is a listing claim, not address corroboration."
         }
       ],
       "tradeoffs": [
         "September 15-22, 2027 availability and seven-night cost have not been checked.",
         "Downtown proximity is a listing claim, not a checked walking route.",
-        "Laundry placement/private use is unconfirmed unless explicitly stated."
+        "Laundry placement/private use is unconfirmed unless explicitly stated.",
+        "Official manager page calls the layout studio-style despite a one-bedroom header, and lists Kitchenette despite a fully stocked kitchen narrative; existing facts retained with conflicts."
       ]
     },
     {
@@ -3604,7 +3722,7 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 Queen Size Bed Harbor View / Room only",
-        "checkedAt": "2026-11-27T21:40:52.950Z",
+        "checkedAt": "2026-11-28T18:47:58.044Z",
         "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
@@ -3711,6 +3829,18 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:52.950Z",
           "note": "Exact existing Room only unit: Sep15-22,2027;7 nights;2 adults/0 children;USD 2192.49 including displayed taxes/fees. Same total before/after source reload at 2026-11-27T21:39:43.936Z/2026-11-27T21:40:52.950Z; available-room card. No selection/reservation."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:47:58.044Z",
+          "note": "Official hotel-linked LetsBook first load: exact existing room-only unit, Sep15-22 2027/seven nights/two adults/zero children/USD. Subtotal 1977+displayed taxes/fees 215.49=total 2192.49, marked incl. taxes/fees; Select Room available. Dates/year and adults checked in dialogs. Repeat source reload failed with page-load/hydration errors; no retry or room selection."
         }
       ],
       "tradeoffs": [
@@ -3763,7 +3893,7 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 King Size Bed Harbor View / Room only",
-        "checkedAt": "2026-11-27T21:40:52.950Z",
+        "checkedAt": "2026-11-28T18:47:58.044Z",
         "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
@@ -3870,6 +4000,18 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:52.950Z",
           "note": "Exact existing Room only unit: Sep15-22,2027;7 nights;2 adults/0 children;USD 2428.71 including displayed taxes/fees. Same total before/after source reload at 2026-11-27T21:39:43.936Z/2026-11-27T21:40:52.950Z; available-room card. No selection/reservation."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:47:58.044Z",
+          "note": "Official hotel-linked LetsBook first load: exact existing room-only unit, Sep15-22 2027/seven nights/two adults/zero children/USD. Subtotal 2190+displayed taxes/fees 238.71=total 2428.71, marked incl. taxes/fees; Select Room available. Dates/year and adults checked in dialogs. Repeat source reload failed with page-load/hydration errors; no retry or room selection."
         }
       ],
       "tradeoffs": [
@@ -4493,6 +4635,498 @@
       ],
       "tradeoffs": [
         "Indexed unit/location evidence only; September 15-22, 2027 price and availability unverified. Address and downtown walking route not independently checked."
+      ]
+    },
+    {
+      "id": "airbnb:1625614298067549627:entire-home",
+      "name": "The Fog and Fir Cottage",
+      "provider": "airbnb",
+      "url": "https://www.airbnb.com/rooms/1625614298067549627",
+      "unit": "Entire three-bedroom home",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "unknown",
+        "washer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 3,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms",
+            "kitchen"
+          ],
+          "url": "https://www.airbnb.com/rooms/1625614298067549627",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Individual Port Angeles listing describes 3BR/1BA home and explicitly Entire home; stocked kitchen with oil/spices/small appliances, hot tub patio and partially fenced yard. Kitchen completeness and laundry not established. Crawl 2026-10-23; not a fresh provider check."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "Kitchen completeness, laundry, exact address and downtown walk are unverified."
+      ]
+    },
+    {
+      "id": "airbnb:1184797958352954633:entire-home",
+      "name": "A Hiker's Getaway",
+      "provider": "airbnb",
+      "url": "https://www.airbnb.com/rooms/1184797958352954633",
+      "unit": "Entire one-bedroom home",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "kitchenette",
+        "washer": {
+          "state": "yes",
+          "location": "in_unit"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "in_unit"
+        },
+        "parking": "free",
+        "bedrooms": 1,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "parking",
+            "bedrooms"
+          ],
+          "url": "https://www.airbnb.com/rooms/1184797958352954633",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Own listing explicitly Entire home in Port Angeles, one bedroom/king bed. Utility room contains washer/dryer, mini-fridge, microwave, coffee setup and sink; conservatively kitchenette, not full kitchen. Own amenities include free parking on premises. Crawl 2026-10-24."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "Not the separately indexed Hiker's Den. Downtown access and stairs unverified; no evidenced full cooking kitchen."
+      ]
+    },
+    {
+      "id": "booking:us:apple-blossom-bungalow:two-bedroom-holiday-home",
+      "name": "Apple Blossom Bungalow",
+      "provider": "booking",
+      "url": "https://www.booking.com/hotel/us/apple-blossom-bungalow.html",
+      "unit": "Two-bedroom holiday home",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "free",
+        "bedrooms": 2,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "parking",
+            "bedrooms"
+          ],
+          "url": "https://www.booking.com/hotel/us/apple-blossom-bungalow.html",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Own individual description identifies two-bedroom holiday home in Sequim, fully equipped kitchen with dishwasher/microwave/oven, washing machine and free on-site private parking. Crawl 2026-09-26. Dryer and laundry placement not evidenced; no current dates/availability/price."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "Dryer, laundry placement and exact access remain unknown."
+      ]
+    },
+    {
+      "id": "booking:us:driftwood-dream-awesome-water-views-of-the-strait-and-canada:three-bedroom-holiday-home",
+      "name": "Driftwood Dream Awesome Water Views of the Strait and Canada",
+      "provider": "booking",
+      "url": "https://www.booking.com/hotel/us/driftwood-dream-awesome-water-views-of-the-strait-and-canada.en-gb.html",
+      "unit": "Three-bedroom holiday home",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 3,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "bedrooms"
+          ],
+          "url": "https://www.booking.com/hotel/us/driftwood-dream-awesome-water-views-of-the-strait-and-canada.en-gb.html",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Individual Sequim holiday home: three bedrooms/two bathrooms, full kitchen with refrigerator/oven/stovetop/microwave/dishwasher; own kitchen list includes washing machine and tumble dryer. Index crawl 2025-07-28 is old, not current provider evidence. Private laundry location, exact address, dates and price unverified."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "Evidence is indexed from July 2025; current operation, amenities and availability need confirmation.",
+        "Private laundry placement and downtown access unverified."
+      ]
+    },
+    {
+      "id": "olympic_coast_retreats:807645:vacation-home",
+      "name": "Liberty Cottage | Cheerful Family Friendly Escape",
+      "provider": "olympic_coast_retreats",
+      "url": "https://olycoastnw.com/en/liberty-cottage-cheerful-family-friendly-escape",
+      "unit": "Three-bedroom vacation home",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "kitchenette",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "parking": "free",
+        "bedrooms": 3,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "parking",
+            "bedrooms"
+          ],
+          "url": "https://olycoastnw.com/en/liberty-cottage-cheerful-family-friendly-escape",
+          "method": "listing_page",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Official own vacation-home page/footer identifies Port Angeles, three bedrooms/sleeps eight, included parking, washer/dryer and Kitchenette category with stove/oven/dishwasher. Kitchen conservatively kitchenette. Header says two baths; narrative says 1.5. House rules prohibit pets while notes allow two dogs with fee. Unit booking property ID807645."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "Conflicting pet rules and bathroom count require clarification; kitchen category is Kitchenette despite cooking appliances.",
+        "Laundry placement and downtown walking route unverified."
+      ]
+    },
+    {
+      "id": "olympic_coast_retreats:520531:vacation-home",
+      "name": "Ridge View Retreat with Mtn Views & Hot Tub",
+      "provider": "olympic_coast_retreats",
+      "url": "https://olycoastnw.com/en/ridge-view-retreat-with-mtn-views-hot-tub",
+      "unit": "Entire three-bedroom cottage",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "in_unit"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "in_unit"
+        },
+        "parking": "free",
+        "bedrooms": 3,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "listing_claim",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "Source says a car is needed and downtown is about a five-minute drive; not a walking claim or checked route.",
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "parking",
+            "bedrooms",
+            "walking"
+          ],
+          "url": "https://olycoastnw.com/en/ridge-view-retreat-with-mtn-views-hot-tub",
+          "method": "listing_page",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Official Port Angeles cottage explicitly Entire property for guest use, three bedrooms, stove/oven/refrigerator/dishwasher and washer/dryer in bathroom/laundry room. Parking included; best suited six, air mattress for up to eight. Car needed; about five-minute drive downtown, not walking. Property ID520531. No quote, calendar check or independent accessibility verification."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "Requires driving per source; no independent step-free/accessibility verification.",
+        "Dog pre-approval and fee stated; no dated total captured."
+      ]
+    },
+    {
+      "id": "olympic_coast_retreats:520519:lower-duplex",
+      "name": "West Nine Retreat with Outside Swing Bed & Views",
+      "provider": "olympic_coast_retreats",
+      "url": "https://olycoastnw.com/en/west-nine-retreat-with-outside-swing-bed-views",
+      "unit": "Entire two-bedroom lower duplex apartment",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "parking": "free",
+        "bedrooms": 2,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "listing_claim",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "Source describes a three-minute downtown drive and walking to local coffee/restaurants; not an explicit downtown-walk claim or checked route.",
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "parking",
+            "bedrooms",
+            "walking"
+          ],
+          "url": "https://olycoastnw.com/en/west-nine-retreat-with-outside-swing-bed-views",
+          "method": "listing_page",
+          "scope": "unit",
+          "checkedAt": "2026-11-28T18:48:00Z",
+          "note": "Official Port Angeles page explicitly entire lower level of up/down duplex, two bedrooms, shared building with upper rental; stove/oven/refrigerator/dishwasher, washer/dryer and included parking. Three-minute drive downtown; walk to local restaurants, not downtown claim. Homepage long-term category but individual page shows no explicit minimum; seven-night acceptance remains unknown. Property ID520519."
+        }
+      ],
+      "tradeoffs": [
+        "September 15-22, 2027 availability and seven-night total are unverified.",
+        "May hear upper-unit footsteps; not whole-house exclusive use.",
+        "Homepage labels long-term rental; no explicit minimum on individual page, seven-night eligibility unverified.",
+        "Private laundry placement unknown. Possible cross-listing identity with other duplex units is unproven; not merged."
       ]
     }
   ]
