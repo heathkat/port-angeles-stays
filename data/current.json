@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261201T035346075Z_manual",
-  "createdAt": "2026-12-01T03:53:46.075Z",
+  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261203T025353582Z_manual",
+  "createdAt": "2026-12-03T02:53:53.582Z",
   "trip": {
     "checkIn": "2027-09-15",
     "checkOut": "2027-09-22",
@@ -25,8 +25,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Eight indexed search calls: downtown/wider Port Angeles, Sequim, Joyce and four listing follow-ups. Fir Cottage entire-unit evidence resolved; added with review-reported laundry location unknown. Pacific NW Nest same crawl rechecked, no unsupported private-laundry upgrade. Trailside unit scope unresolved. Joyce namesakes excluded; no new supported Joyce unit. No direct access, quotes or availability.",
-      "checkedAt": "2026-12-01T03:53:46.075Z"
+      "details": "Seven indexed searches: downtown/wider Port Angeles, Sequim, Joyce, Still Water discovery, Still Water Cottage amenities and two baseline follow-ups. Added two supported Sequim entire rentals. Retreat2 now explicitly entire unit; Seashell scope still unknown. Joyce namesakes excluded. No direct provider access, quote or availability. Index crawl times retained in new evidence.",
+      "checkedAt": "2026-12-03T02:52:50.548Z"
     },
     {
       "provider": "vrbo",
@@ -37,18 +37,20 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Six indexed searches: regional Sequim/Joyce, downtown Port Angeles, Joyce, Dungeness follow-up and two Historic Craftsman follow-ups. Historic Sequim Craftsman entire-home scope established; washer yes, dryer unknown. Existing Port Angeles Craftsman rechecked. Two empty follow-ups, Dungeness carousel-only evidence withheld. No direct provider reads or quotes; permission unestablished.",
-      "checkedAt": "2026-12-01T03:53:46.075Z"
+      "details": "Five indexed searches: Joyce, downtown Port Angeles, Sequim and two Modern Cottage follow-ups. Category/carousel-only hits and unresolved entire-unit evidence withheld. Two follow-ups empty; no retry or direct provider access. No new admitted Vrbo unit or quote.",
+      "checkedAt": "2026-12-03T02:52:50.548Z"
     },
     {
       "provider": "booking",
       "areas": [
+        "downtown_port_angeles",
         "wider_port_angeles",
-        "sequim"
+        "sequim",
+        "joyce"
       ],
       "status": "leads_only",
-      "details": "Three indexed searches: Port Angeles holiday homes, Sequim homes, Olympic Lodge King Room. Two supported Sequim holiday homes and one exact hotel room added. Existing Harts-Desire/Scenic Deck facts encountered, not repriced. No downtown/Joyce-specific Booking search. No direct automated provider access or dated Booking quotes.",
-      "checkedAt": "2026-12-01T03:53:46.075Z"
+      "details": "Five indexed searches: Port Angeles holiday homes, Sequim homes, Joyce hotels, exact Port Angeles Retreat and Red Lion Annex follow-up. Added individually supported Port Angeles three-bedroom entire holiday home. Joyce query returned outside-area results, excluded. Red Lion microwave/fridge not assigned to Annex without room scope. No direct provider access or dated Booking quote.",
+      "checkedAt": "2026-12-03T02:52:50.548Z"
     },
     {
       "provider": "brigadoon",
@@ -59,21 +61,16 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Two manager discovery calls (one shared) found regional and Port Angeles/West catalogues only. No individual manager-source addition; two Booking-sourced Sequim properties independently qualify without importing Brigadoon catalogue inventory. Prior direct403 not retried. No dated quote or precise Joyce unit.",
-      "checkedAt": "2026-12-01T03:53:46.075Z",
+      "details": "Shared manager discovery plus regional/Joyce indexed catalogue follow-up. Official sequimrentals.com catalogues only; no individual qualified new unit or price. Prior direct403 not retried. Regional catalogue coverage is not checked inventory.",
+      "checkedAt": "2026-12-03T02:52:50.548Z",
       "url": "https://sequimrentals.com/our-listings"
     },
     {
       "provider": "olympic_coast_retreats",
-      "areas": [
-        "downtown_port_angeles",
-        "wider_port_angeles",
-        "sequim",
-        "joyce"
-      ],
+      "areas": [],
       "status": "partially_verified",
-      "details": "Shared manager discovery plus regional manager search; official homepage and two individual public pages read. Ravenwood entire front duplex added; Retreat2 parking enriched with exclusive unit type still unknown. Only Port Angeles individual evidence obtained. Homepage long-term category does not establish explicit minimum. Rental fresh-price/repeat BLOCKED / NOT RUN: no authorized dated quote route.",
-      "checkedAt": "2026-12-01T03:53:46.075Z",
+      "details": "Official homepage and Timber+Tide/Sequoia Grove individual public descriptions read; shared manager discovery and one indexed follow-up. Both new units remain unresolved leads: only Clallam County supported, no precise in-scope area established. Approximate map pins not promoted to address corroboration. No additions, fresh quotes or changed baseline facts from this source. Rental fresh-price/repeat BLOCKED / NOT RUN: no authorized route.",
+      "checkedAt": "2026-12-03T02:52:50.548Z",
       "url": "https://olycoastnw.com/"
     },
     {
@@ -82,8 +79,8 @@
         "downtown_port_angeles"
       ],
       "status": "verified",
-      "details": "Official homepage -> public hotel-linked redirect -> exact-trip LetsBook. Existing three room-only quotes repeated after source reload, unchanged USD1807.67/2192.49/2428.71 including displayed taxes/fees. Dates/year/7 nights and2 adults/0 children checked in dialogs. Source observations03:51:12.220Z and03:52:25.423Z December1 UTC (November30 PST). No room selected; not exhaustive room coverage.",
-      "checkedAt": "2026-12-01T03:53:46.075Z",
+      "details": "Official homepage -> hotel-linked redirect -> exact-trip LetsBook. Existing three room-only totals unchanged USD1807.67/2192.49/2428.71 with displayed taxes/fees included; first02:52:18.049Z/reload02:52:50.321Z Dec3 UTC (Dec2 PST). Date/year/seven nights and2 adults/0 children checked in dialogs. No room selected; not exhaustive room coverage.",
+      "checkedAt": "2026-12-03T02:52:50.548Z",
       "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0"
     },
     {
@@ -325,7 +322,7 @@
       "url": "https://www.airbnb.com/rooms/914737666430204525",
       "unit": "Lower-level Olympic Coast Retreat 2",
       "area": "wider_port_angeles",
-      "type": "unknown",
+      "type": "entire_rental",
       "amenities": {
         "kitchen": "kitchenette",
         "washer": {
@@ -397,11 +394,27 @@
           "scope": "unit",
           "checkedAt": "2026-12-01T03:53:46.075Z",
           "note": "Official same-name lower-level unit confirms private entrance, one king bedroom, kitchenette and washer AND dryer in unit; parking option included. Public booking property 520516. Entire-place designation remains unexposed; original type retained. Homepage long-term category; no individual minimum exposed."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "washer",
+            "dryer",
+            "bedrooms"
+          ],
+          "url": "https://www.airbnb.com/rooms/914737666430204525",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.548Z",
+          "note": "New indexed designation explicitly Entire rental unit in Port Angeles, three guests. Own description: private-entrance lower level, one large king bedroom, kitchenette, washer and dryer in unit. Resolves prior exclusive-unit uncertainty. Crawl 2026-12-02T22:46Z. Fine Arts Center/restaurants walk does not establish downtown walking."
         }
       ],
       "tradeoffs": [
         "Kitchenette rather than a full kitchen.",
-        "Downtown walk and exclusive unit scope remain unverified."
+        "Entire rental unit now explicit in indexed source; downtown walk remains unverified."
       ]
     },
     {
@@ -1853,7 +1866,7 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 Queen Size Bed NON Harbor View / Room only",
-        "checkedAt": "2026-12-01T03:52:25.423Z",
+        "checkedAt": "2026-12-03T02:52:50.321Z",
         "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
@@ -2021,6 +2034,30 @@
           "scope": "unit",
           "checkedAt": "2026-12-01T03:52:25.423Z",
           "note": "Source reload repeat: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 1630.00 + 177.67 taxes/fees = 1807.67 included-charge total; Select Room offered. Date/year and guest dialogs checked before reload; room heading ID unchanged after reload. Free cancellation before Sep13,2027."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:18.049Z",
+          "note": "First source observation: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 1630.00 + 177.67 taxes/fees = 1807.67 included-charge total, unchanged. Select Room offered; no selection. Date/year and adult/child dialogs checked before reload. Free cancellation before Sep13,2027."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.321Z",
+          "note": "Source reload repeat: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 1630.00 + 177.67 taxes/fees = 1807.67 included-charge total, unchanged. Select Room offered; no selection. Date/year and adult/child dialogs checked before reload. Free cancellation before Sep13,2027."
         }
       ],
       "tradeoffs": [
@@ -2253,6 +2290,18 @@
           "scope": "unit",
           "checkedAt": "2026-11-27T21:40:59.469Z",
           "note": "Indexed own cottage description: two bedrooms, fully equipped kitchen minus dishwasher. Crawl 2026-11-26T14:36Z. Review mentions laundry rooms without identifying machines/private use; entire-unit status remains unknown."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "kitchen"
+          ],
+          "url": "https://www.airbnb.com/rooms/16167151",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.548Z",
+          "note": "Own indexed Seashell Cottage narrative rechecked: 655 sq ft, two-bedroom cottage, fully equipped kitchen without dishwasher. Crawl 2026-12-01T15:51Z. Retrieved result still lacks explicit entire-unit scope; existing type uncertainty retained. Generic laundry-room review does not establish machines/private use."
         }
       ],
       "tradeoffs": [
@@ -3792,7 +3841,7 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 Queen Size Bed Harbor View / Room only",
-        "checkedAt": "2026-12-01T03:52:25.423Z",
+        "checkedAt": "2026-12-03T02:52:50.321Z",
         "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
@@ -3935,6 +3984,30 @@
           "scope": "unit",
           "checkedAt": "2026-12-01T03:52:25.423Z",
           "note": "Source reload repeat: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 1977.00 + 215.49 taxes/fees = 2192.49 included-charge total; Select Room offered. Date/year and guest dialogs checked before reload; room heading ID unchanged after reload. Free cancellation before Sep13,2027."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:18.049Z",
+          "note": "First source observation: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 1977.00 + 215.49 taxes/fees = 2192.49 included-charge total, unchanged. Select Room offered; no selection. Date/year and adult/child dialogs checked before reload. Free cancellation before Sep13,2027."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.321Z",
+          "note": "Source reload repeat: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 1977.00 + 215.49 taxes/fees = 2192.49 included-charge total, unchanged. Select Room offered; no selection. Date/year and adult/child dialogs checked before reload. Free cancellation before Sep13,2027."
         }
       ],
       "tradeoffs": [
@@ -3987,7 +4060,7 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 King Size Bed Harbor View / Room only",
-        "checkedAt": "2026-12-01T03:52:25.423Z",
+        "checkedAt": "2026-12-03T02:52:50.321Z",
         "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
@@ -4130,6 +4203,30 @@
           "scope": "unit",
           "checkedAt": "2026-12-01T03:52:25.423Z",
           "note": "Source reload repeat: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 2190.00 + 238.71 taxes/fees = 2428.71 included-charge total; Select Room offered. Date/year and guest dialogs checked before reload; room heading ID unchanged after reload. Free cancellation before Sep13,2027."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:18.049Z",
+          "note": "First source observation: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 2190.00 + 238.71 taxes/fees = 2428.71 included-charge total, unchanged. Select Room offered; no selection. Date/year and adult/child dialogs checked before reload. Free cancellation before Sep13,2027."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability",
+            "unit"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.321Z",
+          "note": "Source reload repeat: exact existing room-only unit; Sep15-22,2027,7 nights,2 adults,0 children,USD. 2190.00 + 238.71 taxes/fees = 2428.71 included-charge total, unchanged. Select Room offered; no selection. Date/year and adult/child dialogs checked before reload. Free cancellation before Sep13,2027."
         }
       ],
       "tradeoffs": [
@@ -5675,6 +5772,216 @@
         "Microwave, refrigerator and coffee maker reported in every room; no full kitchen established.",
         "Guest washer/dryer and downtown walking route unknown.",
         "Property address and distance are uncorroborated listing claims."
+      ]
+    },
+    {
+      "id": "airbnb:43490099:entire-cottage",
+      "name": "Cottage on the Bay - Still Water Cottage",
+      "provider": "airbnb",
+      "url": "https://www.airbnb.com/rooms/43490099",
+      "unit": "Entire one-bedroom cottage",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 1,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "Source-described area; address and walking route not independently checked.",
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "bedrooms"
+          ],
+          "url": "https://www.airbnb.com/rooms/43490099",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.548Z",
+          "note": "Individual indexed listing explicitly Entire cottage in Sequim. Own narrative identifies Still Water Cottage on Sequim Bay, one bedroom, one bathroom, full kitchen and laundry room. Index crawl 2026-12-01T22:16Z; retrieved in this run, not a fresh provider-page check. No dated price."
+        }
+      ],
+      "tradeoffs": [
+        "Laundry room mentioned, but washer and dryer individually unconfirmed; private machine use not inferred.",
+        "Bay setting in Sequim, not Port Angeles downtown access; address and route unchecked.",
+        "Indexed amenities mark carbon monoxide alarm unavailable; confirm safety equipment with provider before booking.",
+        "Dates, availability and seven-night total unverified."
+      ]
+    },
+    {
+      "id": "airbnb:1092262252485242538:entire-home",
+      "name": "Cliff House on Sequim Bay - Dock, Kayaks, Olympics",
+      "provider": "airbnb",
+      "url": "https://www.airbnb.com/rooms/1092262252485242538",
+      "unit": "Entire three-bedroom home",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 3,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "Source-described area; address and walking route not independently checked.",
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "bedrooms"
+          ],
+          "url": "https://www.airbnb.com/rooms/1092262252485242538",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.548Z",
+          "note": "Individual indexed listing explicitly Entire home in Sequim. Own description identifies Still Water Cliff House on Sequim Bay, three bedrooms, two bathrooms, full kitchen and great room, up to eight people. Index crawl 2026-11-08T06:49Z; retained index freshness, not current provider verification. No dated quote."
+        }
+      ],
+      "tradeoffs": [
+        "Sequim Bay setting, not a Port Angeles downtown-walk claim; rental address/route unchecked.",
+        "Washer, dryer, parking and stairs not established by retrieved evidence.",
+        "Dates, availability and seven-night total unverified."
+      ]
+    },
+    {
+      "id": "booking:us:port-angeles-retreat-1-mi-to-downtown:three-bedroom-holiday-home",
+      "name": "Port Angeles Retreat - 1 Mi to Downtown!",
+      "provider": "booking",
+      "url": "https://www.booking.com/hotel/us/port-angeles-retreat-1-mi-to-downtown.html",
+      "unit": "Three-bedroom holiday home",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 3,
+        "stairs": "yes"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "Source-described area; address and walking route not independently checked.",
+        "locationEvidence": "listing_claim",
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "kitchen",
+            "bedrooms",
+            "washer",
+            "dryer",
+            "stairs"
+          ],
+          "url": "https://www.booking.com/hotel/us/port-angeles-retreat-1-mi-to-downtown.html",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-03T02:52:50.548Z",
+          "note": "Individual indexed Booking listing says entire place is yours, Port Angeles holiday home, three bedrooms/one bathroom. Own kitchen narrative lists stove, oven and dishwasher. Own GENERAL lists washer and dryer; FAQ stairs required. Index crawl 2026-11-26T14:18Z. No direct provider access or dated quote."
+        }
+      ],
+      "tradeoffs": [
+        "Entry stairs required although the home is single-story.",
+        "Washer and dryer listed for this home; placement/private use not explicit.",
+        "Indexed summary says free private parking, own narrative says free street parking; parking classification left unknown.",
+        "One-mile title is not a checked walking route or explicit walking-to-downtown claim.",
+        "Dates, availability and seven-night total unverified."
       ]
     }
   ]
