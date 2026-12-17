@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261212_manual",
-  "createdAt": "2026-12-12T22:39:12.146Z",
+  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261217T043731Z",
+  "createdAt": "2026-12-17T04:37:31.066Z",
   "trip": {
     "checkIn": "2027-09-15",
     "checkOut": "2027-09-22",
@@ -25,8 +25,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Eight indexed searches across downtown/wider Port Angeles, Sequim and Joyce, including four unit follow-ups. Four supported entire-rental additions: Wrights Croft, Olympic Family Bungalow, Brand-New Sequim Escape, Tended Thicket. Index dates October 29-December 11; observation today is not fresh provider content. Joyce Farmhouse locality still ambiguous. No direct access, trip quote or availability.",
-      "checkedAt": "2026-12-12T22:35:39.926Z"
+      "details": "Six indexed searches: four broad area searches plus Joyce Farmhouse and Cedars and Cidar follow-ups. One existing Port Angeles listing was clarified as an entire three-bedroom home with free parking from an individual search-result snippet; underlying content crawl 2026-11-30. No direct page reads, date-specific prices or availability.",
+      "checkedAt": "2026-12-17T04:37:10.852Z"
     },
     {
       "provider": "vrbo",
@@ -37,8 +37,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Five indexed searches across downtown/wider Port Angeles, Sequim and Joyce plus Indian Valley unit follow-up (no results). Many hits dominated by related-property carousels; no amenity imports or qualifying additions. Indian Valley entire-unit scope and Twin cabins exact area remain unresolved. No direct access, quote or availability checks.",
-      "checkedAt": "2026-12-12T22:35:39.926Z"
+      "details": "Four indexed searches covered all target areas. Results were broad area pages and carousel snippets; generic rates were not tied to the requested dates, adults and an exact unit, so none were recorded as quotes. No direct listing reads or availability checks; direct-source permission remains unestablished.",
+      "checkedAt": "2026-12-17T04:37:31.066Z"
     },
     {
       "provider": "booking",
@@ -49,31 +49,31 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Three indexed searches for Port Angeles hotel rooms/homes, Sequim and Joyce. Added SQ The-Crab-Shack; enriched existing SQ Olympic-View-Cottage dryer and free private parking. Port Angeles Retreat parking conflict retained. Crescent Beach Retreat locality and Cozy Cabin inconsistent room/home scope withheld. No direct provider access or dated quotes.",
-      "checkedAt": "2026-12-12T22:35:39.926Z"
+      "details": "Four indexed searches covered Port Angeles hotels/homes, Sequim and Joyce. Broad result pages surfaced names but no new unit-specific, date-and-guest-bound quote; Joyce returned no relevant local listing in this pass. No direct page reads or availability checks under the recorded automation restriction.",
+      "checkedAt": "2026-12-17T04:37:31.066Z"
     },
     {
       "provider": "brigadoon",
       "areas": [
-        "downtown_port_angeles",
         "wider_port_angeles",
         "sequim",
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Three indexed searches across Port Angeles/downtown, Sequim and Joyce. Found manager-branded Guesty pages for Garden Gate and Strait by the Sea, but explicit entire-unit scope and official catalogue linkage not established in captured evidence; withheld as unresolved leads. Prior main-site 403 not retried; no alternate direct-fetch bypass or quote attempt.",
-      "checkedAt": "2026-12-12T22:35:39.926Z",
+      "details": "Four indexed searches: Port Angeles and Sequim/Joyce discovery plus Garden Gate and Strait by the Sea follow-ups. Added The Garden Gate from individually named Brigadoon-branded and corroborating listing snippets supporting a two-bedroom private home in Port Angeles; no direct page, exact address, fees, price or availability check. Strait by the Sea remains an unresolved studio lead because whole-unit scope is not established. Prior main-site 403 was not retried; no alternate-host direct fetch.",
+      "checkedAt": "2026-12-17T04:37:10.852Z",
       "url": "https://sequimrentals.com/our-listings"
     },
     {
       "provider": "olympic_coast_retreats",
       "areas": [
         "wider_port_angeles",
-        "sequim"
+        "sequim",
+        "joyce"
       ],
       "status": "partially_verified",
-      "details": "One indexed discovery and six direct public page reads: homepage, Black Diamond, Timber+Tide, Sequoia Grove, West Nine and Ravenwood. Added entire Black Diamond home from narrative location on Black Diamond Road near Port Angeles; catalogue county-only label disclosed. Timber+Tide/Sequoia areas unresolved; existing long-term-category cautions retained. No dated rental quote route.",
-      "checkedAt": "2026-12-12T22:36:45.359Z",
+      "details": "Two indexed searches. A result repeated the existing Olympic Coast Retreat 2 listing facts; no newer direct-source read or material change. The separate Olympic Coast Rentals company result was excluded. Retained direct public-page evidence is from 2026-12-12; no current quote or availability check.",
+      "checkedAt": "2026-12-17T04:37:31.066Z",
       "url": "https://olycoastnw.com/"
     },
     {
@@ -81,9 +81,9 @@
       "areas": [
         "downtown_port_angeles"
       ],
-      "status": "verified",
-      "details": "Official homepage Book a Room -> hotel redirect -> LetsBook. Three exact existing units checked/reload repeated for Sep 15-22 2027, 7 nights/1 room/2 adults/0 children/USD incl. displayed taxes/fees. Totals unchanged: 1807.67/2192.49/2428.71. Date/year and guest dialogs inspected; no room selection/reservation. Initial lost browser handle recovered; no access barrier bypass. Not exhaustive rooms.",
-      "checkedAt": "2026-12-12T22:37:23.896Z",
+      "status": "not_searched",
+      "details": "No direct hotel quote or availability recheck in this run. The three exact 2027 room quotes from 2026-12-12 remain historical evidence only.",
+      "checkedAt": null,
       "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0"
     },
     {
@@ -91,8 +91,8 @@
       "url": "https://www.furnishedfinder.com/housing/us--wa--port-angeles?map=%7B%22min%22%3A%7B%22latitude%22%3A48.020764272920786%2C%22longitude%22%3A-123.75937020845711%7D%2C%22max%22%3A%7B%22latitude%22%3A48.17092869870365%2C%22longitude%22%3A-123.19268097661435%7D%7D&moveDate&page=%7B%22currentPage%22%3A1%7D",
       "areas": [],
       "status": "not_authorized",
-      "details": "Existing user search link retained for direct browsing only; no listing collection/republication permission, no search/read/import. Monthly leases not converted to seven-night quotes.",
-      "checkedAt": "2026-11-25T18:48:20.858Z"
+      "details": "No listing search, read or import. The existing user search link is reference-only under the recorded collection/republication restriction; terms were not rechecked in this run.",
+      "checkedAt": null
     }
   ],
   "candidates": [
@@ -1879,7 +1879,7 @@
         "downtownWalkClaim": false
       },
       "quote": {
-        "status": "dated_quote",
+        "status": "historical_quote",
         "amount": 1807.67,
         "currency": "USD",
         "basis": "whole_stay",
@@ -1888,7 +1888,7 @@
         "adults": 2,
         "unit": "1 Queen Size Bed NON Harbor View / Room only",
         "checkedAt": "2026-12-12T22:37:23.896Z",
-        "availability": "available",
+        "availability": "unknown",
         "totalStatus": "complete",
         "exclusions": []
       },
@@ -2831,7 +2831,7 @@
       "url": "https://www.airbnb.com/rooms/52165455",
       "unit": "West Side Paradise",
       "area": "wider_port_angeles",
-      "type": "unknown",
+      "type": "entire_rental",
       "amenities": {
         "kitchen": "unknown",
         "washer": {
@@ -2842,7 +2842,7 @@
           "state": "unknown",
           "location": "unknown"
         },
-        "parking": "unknown",
+        "parking": "free",
         "bedrooms": 3,
         "stairs": "unknown"
       },
@@ -2883,11 +2883,25 @@
           "scope": "unit",
           "checkedAt": "2026-11-22T19:03:49.299Z",
           "note": "Indexed individual Airbnb result title identifies a 3BR house for rent in Port Angeles. No description/amenity excerpt or entire-place header was returned; title-only lead. Index crawl 2026-10-24; not a direct page or September availability check."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "kitchen",
+            "parking",
+            "bedrooms"
+          ],
+          "url": "https://www.airbnb.com/rooms/52165455",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-17T04:37:10.852Z",
+          "note": "Indexed individual result describes an entire 3-bedroom Port Angeles home with a kitchen and free parking; kitchen type is not stated. Search result cites listing content crawled 2026-11-30; no direct page, date-specific price or availability check."
         }
       ],
       "tradeoffs": [
         "September 15-22, 2027 availability and seven-night cost have not been checked.",
-        "Entire-versus-shared accommodation scope remains unconfirmed."
+        "Kitchen setup is not specified; laundry remains unverified."
       ]
     },
     {
@@ -4008,7 +4022,7 @@
         "downtownWalkClaim": false
       },
       "quote": {
-        "status": "dated_quote",
+        "status": "historical_quote",
         "amount": 2192.49,
         "currency": "USD",
         "basis": "whole_stay",
@@ -4017,7 +4031,7 @@
         "adults": 2,
         "unit": "1 Queen Size Bed Harbor View / Room only",
         "checkedAt": "2026-12-12T22:37:23.896Z",
-        "availability": "available",
+        "availability": "unknown",
         "totalStatus": "complete",
         "exclusions": []
       },
@@ -4328,7 +4342,7 @@
         "downtownWalkClaim": false
       },
       "quote": {
-        "status": "dated_quote",
+        "status": "historical_quote",
         "amount": 2428.71,
         "currency": "USD",
         "basis": "whole_stay",
@@ -4337,7 +4351,7 @@
         "adults": 2,
         "unit": "1 King Size Bed Harbor View / Room only",
         "checkedAt": "2026-12-12T22:37:23.896Z",
-        "availability": "available",
+        "availability": "unknown",
         "totalStatus": "complete",
         "exclusions": []
       },
@@ -7558,6 +7572,83 @@
         "Rural Black Diamond Road near Port Angeles per narrative; catalogue says Clallam County. No exact address or walking route checked.",
         "Washer and dryer listed; placement/private use unknown. Accessibility marketing does not establish a step-free entrance.",
         "Displayed policy offers 95%, not 100%, prepayment refund at least 30 days before arrival; later tiers lower. No date-specific booking or price check."
+      ]
+    },
+    {
+      "id": "brigadoon:69011e3066425400139a55e4:entire-home",
+      "name": "The Garden Gate",
+      "provider": "brigadoon",
+      "url": "https://brigadoonvacationrental.guestybookings.com/en/properties/69011e3066425400139a55e4",
+      "unit": "Entire two-bedroom vacation home",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "unknown",
+        "washer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 2,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "locationEvidence": "listing_claim",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "Brigadoon-branded listing describes a semi-rural Port Angeles neighborhood; no exact address or downtown walking route checked."
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms"
+          ],
+          "url": "https://brigadoonvacationrental.guestybookings.com/en/properties/69011e3066425400139a55e4",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-17T04:37:10.852Z",
+          "note": "Brigadoon-branded individual listing result names The Garden Gate as a single-story home with two queen bedrooms plus a sofa bed, in a semi-rural Port Angeles neighborhood. Search index crawled 2026-12-06; no direct page, exact address, availability or date-specific quote check."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms"
+          ],
+          "url": "https://agreatertown.com/port-angeles-wa/2-br-private-vacation-home-vacation-rental-0002298497036",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-17T04:37:10.852Z",
+          "note": "A second indexed result for the named Garden Gate labels it a private vacation home with two bedrooms in Port Angeles. Third-party listing evidence; indexed crawl predates this run and provides no current price or availability."
+        }
+      ],
+      "tradeoffs": [
+        "No date-specific price or availability; exact address, kitchen, laundry, parking and downtown walk remain unverified."
       ]
     }
   ]
