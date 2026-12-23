@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261223T072557Z",
-  "createdAt": "2026-12-23T07:25:57.642Z",
+  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261223T072748Z",
+  "createdAt": "2026-12-23T07:27:48.243Z",
   "trip": {
     "checkIn": "2027-09-15",
     "checkOut": "2027-09-22",
@@ -7936,7 +7936,7 @@
       "area": "sequim",
       "type": "entire_rental",
       "amenities": {
-        "kitchen": "full",
+        "kitchen": "unknown",
         "washer": {
           "state": "unknown",
           "location": "unknown"
@@ -8004,6 +8004,7 @@
       ],
       "tradeoffs": [
         "Open studio layout; no separate bedroom. Laundry not verified.",
+        "The listing mentions a kitchen and dishwasher; the full cooking setup is unconfirmed.",
         "Beach setting is listing-described; trip price and availability not checked."
       ]
     },
