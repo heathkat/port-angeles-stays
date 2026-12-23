@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261217T043731Z",
-  "createdAt": "2026-12-17T04:37:31.066Z",
+  "datasetId": "2027-09-15_2027-09-22_2-adults_review_20261223T072557Z",
+  "createdAt": "2026-12-23T07:25:57.642Z",
   "trip": {
     "checkIn": "2027-09-15",
     "checkOut": "2027-09-22",
@@ -25,8 +25,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Six indexed searches: four broad area searches plus Joyce Farmhouse and Cedars and Cidar follow-ups. One existing Port Angeles listing was clarified as an entire three-bedroom home with free parking from an individual search-result snippet; underlying content crawl 2026-11-30. No direct page reads, date-specific prices or availability.",
-      "checkedAt": "2026-12-17T04:37:10.852Z"
+      "details": "Indexed discovery covered downtown and wider Port Angeles, Sequim and Joyce. Added two Sequim tiny homes, corroborated Strait by the Sea as an entire studio on a matching Brigadoon lead, and clarified in-unit laundry at Burns Bungalow. Joyce-area follow-ups did not resolve two existing unknown areas. No direct Airbnb page, trip quote or availability.",
+      "checkedAt": "2026-12-23T07:25:57.642Z"
     },
     {
       "provider": "vrbo",
@@ -37,8 +37,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Four indexed searches covered all target areas. Results were broad area pages and carousel snippets; generic rates were not tied to the requested dates, adults and an exact unit, so none were recorded as quotes. No direct listing reads or availability checks; direct-source permission remains unestablished.",
-      "checkedAt": "2026-12-17T04:37:31.066Z"
+      "details": "Indexed discovery covered wider Port Angeles, downtown walk-oriented rentals, Sequim and Joyce. Added Strait Blue Cottage; reconfirmed existing Craftsman identity, not its dryer. Withheld Creekside Cottage because Port Angeles and Sequim area labels conflict. No direct Vrbo listing or quote reads; permission remains unestablished.",
+      "checkedAt": "2026-12-23T07:25:57.642Z"
     },
     {
       "provider": "booking",
@@ -49,8 +49,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Four indexed searches covered Port Angeles hotels/homes, Sequim and Joyce. Broad result pages surfaced names but no new unit-specific, date-and-guest-bound quote; Joyce returned no relevant local listing in this pass. No direct page reads or availability checks under the recorded automation restriction.",
-      "checkedAt": "2026-12-17T04:37:31.066Z"
+      "details": "Indexed downtown Port Angeles hotel, wider Port Angeles and Sequim/Joyce discovery; added a named Quality Inn queen room and enriched Garden Gate's kitchen, washer and parking. Uptown Inn queen inventory may overlap Quality Inn; no separate entry. No direct Booking.com access or date-specific quote.",
+      "checkedAt": "2026-12-23T07:25:57.642Z"
     },
     {
       "provider": "brigadoon",
@@ -60,8 +60,8 @@
         "joyce"
       ],
       "status": "leads_only",
-      "details": "Four indexed searches: Port Angeles and Sequim/Joyce discovery plus Garden Gate and Strait by the Sea follow-ups. Added The Garden Gate from individually named Brigadoon-branded and corroborating listing snippets supporting a two-bedroom private home in Port Angeles; no direct page, exact address, fees, price or availability check. Strait by the Sea remains an unresolved studio lead because whole-unit scope is not established. Prior main-site 403 was not retried; no alternate-host direct fetch.",
-      "checkedAt": "2026-12-17T04:37:10.852Z",
+      "details": "Indexed Port Angeles, Sequim and Joyce discovery. Added Strait by the Sea once, with exact-name/narrative and whole-studio corroboration from Airbnb. Enriched the Garden Gate with the matching Booking.com listing; no direct access or trip quote. Prior main-site 403 not retried.",
+      "checkedAt": "2026-12-23T07:25:57.642Z",
       "url": "https://sequimrentals.com/our-listings"
     },
     {
@@ -72,8 +72,8 @@
         "joyce"
       ],
       "status": "partially_verified",
-      "details": "Two indexed searches. A result repeated the existing Olympic Coast Retreat 2 listing facts; no newer direct-source read or material change. The separate Olympic Coast Rentals company result was excluded. Retained direct public-page evidence is from 2026-12-12; no current quote or availability check.",
-      "checkedAt": "2026-12-17T04:37:31.066Z",
+      "details": "Indexed discovery in wider Port Angeles, Sequim and Joyce and three public catalogue/listing reads. Cherry Hill's studio/bedroom and kitchen labels still differ; existing record and caveats unchanged. Timber + Tide was not added: manager catalogue says Clallam County, and the Vrbo locality label does not resolve its target area. No trip quote or availability.",
+      "checkedAt": "2026-12-23T07:25:57.642Z",
       "url": "https://olycoastnw.com/"
     },
     {
@@ -81,9 +81,9 @@
       "areas": [
         "downtown_port_angeles"
       ],
-      "status": "not_searched",
-      "details": "No direct hotel quote or availability recheck in this run. The three exact 2027 room quotes from 2026-12-12 remain historical evidence only.",
-      "checkedAt": null,
+      "status": "verified",
+      "details": "Official hotel booking link redirected to LetsBook. The three included room-only choices showed the same seven-night USD totals before and after reload, displayed taxes/fees included, Sep 15-22 2027 for one room/two adults/zero children. No room selected or reservation; final booking availability can change.",
+      "checkedAt": "2026-12-23T07:24:55.377Z",
       "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0"
     },
     {
@@ -1879,7 +1879,7 @@
         "downtownWalkClaim": false
       },
       "quote": {
-        "status": "historical_quote",
+        "status": "dated_quote",
         "amount": 1807.67,
         "currency": "USD",
         "basis": "whole_stay",
@@ -1887,8 +1887,8 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 Queen Size Bed NON Harbor View / Room only",
-        "checkedAt": "2026-12-12T22:37:23.896Z",
-        "availability": "unknown",
+        "checkedAt": "2026-12-23T07:24:55.377Z",
+        "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
       },
@@ -2180,11 +2180,22 @@
           "scope": "unit",
           "checkedAt": "2026-12-12T22:37:23.896Z",
           "note": "Source reload repeat December 12: 1 Queen Size Bed NON Harbor View / Room only; Sep 15-22 2027, 7 nights, 1 room/2 adults/0 children, USD. Subtotal 1630.00 + displayed taxes/fees 177.67 = 1807.67 total incl. taxes/fees. Dates/year and guest dialogs inspected in first pass; matching source URL and room totals retained after reload. Free cancellation before Sep 13; cutoff/later penalties not inspected. No room selected."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:24:55.377Z",
+          "note": "Hotel-linked room-only offer for 1 Queen Size Bed NON Harbor View / Room only; Sep 15-22, 2027, seven nights, one room, two adults, zero children. USD 1,630.00 + 177.67 displayed taxes/fees = 1,807.67. In Available rooms with an enabled Select Room button, checked before and after reload. Free cancellation before Sep 13 shown; no selection or reservation."
         }
       ],
       "tradeoffs": [
-        "December 12 source-reload recheck: USD 1807.67 room-only total for seven nights; unchanged from December 11.",
-        "Direct-source room-only quote for two adults, including displayed taxes/fees; observed before and after source reload, not a reservation or price hold.",
+        "December 22 source recheck: USD 1,807.67 room-only total for seven nights, unchanged from December 12.",
+        "Shown available for two adults, including displayed taxes and fees; verified after reload without selecting or holding a room.",
         "Listed free cancellation before September 13, 2027; exact cutoff time and later penalties not captured.",
         "All-room microwave/fridge/coffee maker listed by hotel; full kitchen and guest laundry unconfirmed. No air conditioning.",
         "Short but hilly/steps-based downtown access; retained November 21 route, not newly checked. Elevator serves rooms, not necessarily the town route.",
@@ -4022,7 +4033,7 @@
         "downtownWalkClaim": false
       },
       "quote": {
-        "status": "historical_quote",
+        "status": "dated_quote",
         "amount": 2192.49,
         "currency": "USD",
         "basis": "whole_stay",
@@ -4030,8 +4041,8 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 Queen Size Bed Harbor View / Room only",
-        "checkedAt": "2026-12-12T22:37:23.896Z",
-        "availability": "unknown",
+        "checkedAt": "2026-12-23T07:24:55.377Z",
+        "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
       },
@@ -4298,11 +4309,22 @@
           "scope": "unit",
           "checkedAt": "2026-12-12T22:37:23.896Z",
           "note": "Source reload repeat December 12: 1 Queen Size Bed Harbor View / Room only; Sep 15-22 2027, 7 nights, 1 room/2 adults/0 children, USD. Subtotal 1977.00 + displayed taxes/fees 215.49 = 2192.49 total incl. taxes/fees. Dates/year and guest dialogs inspected in first pass; matching source URL and room totals retained after reload. Free cancellation before Sep 13; cutoff/later penalties not inspected. No room selected."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:24:55.377Z",
+          "note": "Hotel-linked room-only offer for 1 Queen Size Bed Harbor View / Room only; Sep 15-22, 2027, seven nights, one room, two adults, zero children. USD 1,977.00 + 215.49 displayed taxes/fees = 2,192.49. In Available rooms with an enabled Select Room button, checked before and after reload. Free cancellation before Sep 13 shown; no selection or reservation."
         }
       ],
       "tradeoffs": [
-        "December 12 source-reload recheck: USD 2192.49 room-only total for seven nights; unchanged from December 11.",
-        "Direct-source room-only quote for two adults, including displayed taxes/fees; observed before and after source reload, not a reservation or price hold.",
+        "December 22 source recheck: USD 2,192.49 room-only total for seven nights, unchanged from December 12.",
+        "Shown available for two adults, including displayed taxes and fees; verified after reload without selecting or holding a room.",
         "Listed free cancellation before September 13, 2027; exact cutoff time and later penalties not captured.",
         "All-room microwave/fridge/coffee maker listed by hotel; full kitchen and guest laundry unconfirmed. No air conditioning.",
         "Short but hilly/steps-based downtown access; retained November 21 route, not newly checked. Elevator serves rooms, not necessarily the town route.",
@@ -4342,7 +4364,7 @@
         "downtownWalkClaim": false
       },
       "quote": {
-        "status": "historical_quote",
+        "status": "dated_quote",
         "amount": 2428.71,
         "currency": "USD",
         "basis": "whole_stay",
@@ -4350,8 +4372,8 @@
         "checkOut": "2027-09-22",
         "adults": 2,
         "unit": "1 King Size Bed Harbor View / Room only",
-        "checkedAt": "2026-12-12T22:37:23.896Z",
-        "availability": "unknown",
+        "checkedAt": "2026-12-23T07:24:55.377Z",
+        "availability": "available",
         "totalStatus": "complete",
         "exclusions": []
       },
@@ -4618,11 +4640,22 @@
           "scope": "unit",
           "checkedAt": "2026-12-12T22:37:23.896Z",
           "note": "Source reload repeat December 12: 1 King Size Bed Harbor View / Room only; Sep 15-22 2027, 7 nights, 1 room/2 adults/0 children, USD. Subtotal 2190.00 + displayed taxes/fees 238.71 = 2428.71 total incl. taxes/fees. Dates/year and guest dialogs inspected in first pass; matching source URL and room totals retained after reload. Free cancellation before Sep 13; cutoff/later penalties not inspected. No room selected."
+        },
+        {
+          "fields": [
+            "quote",
+            "availability"
+          ],
+          "url": "https://letsbook.me/booking/portangelesinn?checkin=2027-09-15&checkout=2027-09-22&adults=2&children=0",
+          "method": "browser",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:24:55.377Z",
+          "note": "Hotel-linked room-only offer for 1 King Size Bed Harbor View / Room only; Sep 15-22, 2027, seven nights, one room, two adults, zero children. USD 2,190.00 + 238.71 displayed taxes/fees = 2,428.71. In Available rooms with an enabled Select Room button, checked before and after reload. Free cancellation before Sep 13 shown; no selection or reservation."
         }
       ],
       "tradeoffs": [
-        "December 12 source-reload recheck: USD 2428.71 room-only total for seven nights; unchanged from December 11.",
-        "Direct-source room-only quote for two adults, including displayed taxes/fees; observed before and after source reload, not a reservation or price hold.",
+        "December 22 source recheck: USD 2,428.71 room-only total for seven nights, unchanged from December 12.",
+        "Shown available for two adults, including displayed taxes and fees; verified after reload without selecting or holding a room.",
         "Listed free cancellation before September 13, 2027; exact cutoff time and later penalties not captured.",
         "All-room microwave/fridge/coffee maker listed by hotel; full kitchen and guest laundry unconfirmed. No air conditioning.",
         "Short but hilly/steps-based downtown access; retained November 21 route, not newly checked. Elevator serves rooms, not necessarily the town route.",
@@ -4641,11 +4674,11 @@
         "kitchen": "full",
         "washer": {
           "state": "yes",
-          "location": "unknown"
+          "location": "in_unit"
         },
         "dryer": {
           "state": "yes",
-          "location": "unknown"
+          "location": "in_unit"
         },
         "parking": "free",
         "bedrooms": null,
@@ -4692,11 +4725,22 @@
           "scope": "unit",
           "checkedAt": "2026-11-25T18:48:20.858Z",
           "note": "Indexed individual listing and follow-up reviewed; crawl 2026-11-14. Entire home in Port Angeles, named Burns Bungalow; explicit walking distance to downtown, fully equipped kitchen, washer/dryer, free parking and fenced yard. Private laundry location/route not established."
+        },
+        {
+          "fields": [
+            "washer",
+            "dryer"
+          ],
+          "url": "https://www.airbnb.com/rooms/50780113",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 18: the Burns Bungalow individual amenity list explicitly says both Free washer - In unit and Free dryer - In unit."
         }
       ],
       "tradeoffs": [
         "No date-specific rental price or availability verified.",
-        "Washer/dryer listed; exclusive in-unit use not established.",
+        "Airbnb's indexed amenity list places both machines in the unit; not a direct page check.",
         "Downtown walking is a listing claim, not a checked route."
       ]
     },
@@ -7583,16 +7627,16 @@
       "area": "wider_port_angeles",
       "type": "entire_rental",
       "amenities": {
-        "kitchen": "unknown",
+        "kitchen": "full",
         "washer": {
-          "state": "unknown",
+          "state": "yes",
           "location": "unknown"
         },
         "dryer": {
           "state": "unknown",
           "location": "unknown"
         },
-        "parking": "unknown",
+        "parking": "free",
         "bedrooms": 2,
         "stairs": "unknown"
       },
@@ -7645,10 +7689,408 @@
           "scope": "unit",
           "checkedAt": "2026-12-17T04:37:10.852Z",
           "note": "A second indexed result for the named Garden Gate labels it a private vacation home with two bedrooms in Port Angeles. Third-party listing evidence; indexed crawl predates this run and provides no current price or availability."
+        },
+        {
+          "fields": [
+            "kitchen",
+            "washer",
+            "parking"
+          ],
+          "url": "https://www.booking.com/hotel/us/the-garden-gate.html",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Nov 28: the matching named two-bedroom, two-bath Port Angeles holiday home lists a private equipped kitchen with oven, dishwasher, refrigerator and microwave, a washing machine and free private parking. Washer location and dryer not established."
         }
       ],
       "tradeoffs": [
-        "No date-specific price or availability; exact address, kitchen, laundry, parking and downtown walk remain unverified."
+        "The matching indexed listing confirms a full kitchen, washer and free private parking; laundry placement and dryer not verified.",
+        "The manager describes a single-story home; entry steps and exact address are not established. No trip quote or availability."
+      ]
+    },
+    {
+      "id": "airbnb:51473978:entire-guesthouse",
+      "name": "Dungeness Tiny House near the best of the Olympics",
+      "provider": "airbnb",
+      "url": "https://www.airbnb.com/rooms/51473978",
+      "unit": "Entire studio guesthouse",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 0,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "locationEvidence": "listing_claim",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms",
+            "kitchen",
+            "washer",
+            "dryer"
+          ],
+          "url": "https://www.airbnb.com/rooms/51473978",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 18: Airbnb labels the Sequim space an entire guesthouse. The host describes a studio by the Dungeness River with a full kitchen, washer and dryer and a fold-out queen. Parking is mentioned, but charges and laundry placement aren't established from the host description."
+        }
+      ],
+      "tradeoffs": [
+        "Studio with a fold-out queen, not a separate bedroom.",
+        "Indexed amenities; parking fees, laundry placement, trip price and availability not verified."
+      ]
+    },
+    {
+      "id": "airbnb:1731660020431680530:entire-tiny-house",
+      "name": "New stream side tiny home with bedroom and loft",
+      "provider": "airbnb",
+      "url": "https://www.airbnb.com/rooms/1731660020431680530",
+      "unit": "Entire tiny house with one bedroom and loft",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "yes",
+          "location": "in_unit"
+        },
+        "dryer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "parking": "free",
+        "bedrooms": 1,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "locationEvidence": "listing_claim",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms",
+            "kitchen",
+            "washer",
+            "dryer",
+            "parking"
+          ],
+          "url": "https://www.airbnb.com/rooms/1731660020431680530",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Nov 12: individual Sequim property advertises the complete tiny home with a queen bedroom, loft, kitchen and washer/dryer; amenities explicitly list a free in-unit washer and free on-site parking. It describes a gas stove. Dryer placement is not independently confirmed."
+        }
+      ],
+      "tradeoffs": [
+        "Bedroom plus a sleeping loft; access to the loft wasn't checked.",
+        "Optional RV site is not part of this unit. Trip price and availability not verified."
+      ]
+    },
+    {
+      "id": "vrbo:3676879:entire-cottage",
+      "name": "Strait Blue Cottage",
+      "provider": "vrbo",
+      "url": "https://www.vrbo.com/3676879",
+      "unit": "Entire two-bedroom cottage",
+      "area": "wider_port_angeles",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "unknown",
+        "washer": {
+          "state": "yes",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": 2,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "locationEvidence": "listing_claim",
+        "basis": "listing_claim",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": "The listing says guests can walk downtown, and its own review mentions walking to the pier. No route, incline or minutes checked.",
+        "downtownWalkClaim": true
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms",
+            "washer",
+            "walking"
+          ],
+          "url": "https://www.vrbo.com/3676879",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 17: the individual Port Angeles cottage card has two queen bedrooms, a private fenced yard, and lists a washer. The title claims a walk downtown, and an individual-property review reports walking to the pier and restaurants. Carousel amenities were excluded."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area"
+          ],
+          "url": "https://www.expedia.com/Port-Angeles-Hotels-Strait-Blue-Cottage.h99927465.Hotel-Information",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Oct 27: exact-name companion page identifies the same vacation home and private fenced yard in Cherry Hill. This supports the wider Port Angeles bucket, not an independently checked address or walking route."
+        }
+      ],
+      "tradeoffs": [
+        "Cherry Hill; walking to downtown is a listing claim, not a checked route.",
+        "Dryer, kitchen equipment, parking fees, trip price and availability not verified."
+      ]
+    },
+    {
+      "id": "brigadoon:67b4f92318c3e200219a7f9a:entire-studio",
+      "name": "Strait by the Sea",
+      "provider": "brigadoon",
+      "url": "https://brigadoonvacationrental.guestybookings.com/en/properties/67b4f92318c3e200219a7f9a",
+      "unit": "Entire beachfront studio guesthouse",
+      "area": "sequim",
+      "type": "entire_rental",
+      "amenities": {
+        "kitchen": "full",
+        "washer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "free",
+        "bedrooms": 0,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "locationEvidence": "listing_claim",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "bedrooms",
+            "kitchen"
+          ],
+          "url": "https://brigadoonvacationrental.guestybookings.com/en/properties/67b4f92318c3e200219a7f9a",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 6: Brigadoon identifies the named Sequim studio cottage, a queen bed, full bathroom and updated kitchen with dishwasher. The studio is advertised as a drive from downtown Sequim; no route checked."
+        },
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area",
+            "parking"
+          ],
+          "url": "https://www.airbnb.com/rooms/1245045126536665031",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Nov 17: same distinctive title, description, beach setting and kitchen details; explicit entire guesthouse classification and free on-site garage parking. Recorded as one unit, not an extra Airbnb result."
+        }
+      ],
+      "tradeoffs": [
+        "Open studio layout; no separate bedroom. Laundry not verified.",
+        "Beach setting is listing-described; trip price and availability not checked."
+      ]
+    },
+    {
+      "id": "booking:us:hotel-east-second-street-port-angeles:queen-non-smoking",
+      "name": "Quality Inn Port Angeles - Queen Room",
+      "provider": "booking",
+      "url": "https://www.booking.com/hotel/us/hotel-east-second-street-port-angeles.html",
+      "unit": "Queen Room - Non-Smoking",
+      "area": "downtown_port_angeles",
+      "type": "hotel",
+      "amenities": {
+        "kitchen": "unknown",
+        "washer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "dryer": {
+          "state": "unknown",
+          "location": "unknown"
+        },
+        "parking": "unknown",
+        "bedrooms": null,
+        "stairs": "unknown"
+      },
+      "proximity": {
+        "walkable": "unknown",
+        "locationEvidence": "address_corroborated",
+        "basis": "unknown",
+        "walkingMinutes": null,
+        "origin": null,
+        "destination": null,
+        "description": null,
+        "downtownWalkClaim": false
+      },
+      "quote": {
+        "status": "not_verified",
+        "amount": null,
+        "currency": null,
+        "basis": "unknown",
+        "checkIn": null,
+        "checkOut": null,
+        "adults": null,
+        "unit": null,
+        "checkedAt": null,
+        "availability": "unknown",
+        "totalStatus": "unknown",
+        "exclusions": []
+      },
+      "evidence": [
+        {
+          "fields": [
+            "listing",
+            "unit",
+            "area"
+          ],
+          "url": "https://www.booking.com/hotel/us/hotel-east-second-street-port-angeles.html",
+          "method": "search_result",
+          "scope": "unit",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 22: Booking.com lists this exact Queen Room - Non-Smoking with one queen bed at Quality Inn Port Angeles. No exact trip quote, room kitchen or laundry evidence."
+        },
+        {
+          "fields": [
+            "listing",
+            "area"
+          ],
+          "url": "https://www.choicehotels.com/en-xl/washington/port-angeles/quality-inn-hotels/wa099",
+          "method": "search_result",
+          "scope": "property",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 8: the hotel chain locates the property at 101 East 2nd Street, a few blocks from the Port Angeles-Victoria ferry. Address is for the property; placement of this room within its buildings was not verified."
+        },
+        {
+          "fields": [
+            "area"
+          ],
+          "url": "https://en.planetofhotels.com/usa/port-angeles/quality-inn-uptown",
+          "method": "search_result",
+          "scope": "property",
+          "checkedAt": "2026-12-23T07:25:57.642Z",
+          "note": "Indexed Dec 16: independent directory agrees on the hotel's 101 East 2nd Street address; exact room placement is not independently known."
+        }
+      ],
+      "tradeoffs": [
+        "Downtown hotel choice; no room kitchen, laundry, parking fees, trip price or availability verified.",
+        "The nearby Uptown Inn was not added separately because its queen-room inventory may overlap."
       ]
     }
   ]
