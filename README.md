@@ -2,7 +2,9 @@
 # Port Angeles Stay Finder
 
 Public static comparison of researched hotels and rentals. This is saved evidence,
-not live availability or a booking service. Source and price-check times are visible.
+not live availability or a booking service. The current snapshot is frozen from
+December 2026; its prices and availability are no longer checked. Source and
+price-check times remain visible.
 Illustrations are original decorative graphics, not property photographs.
 
 Favorites, notes and rejected stays are stored only in the visitor's browser.
